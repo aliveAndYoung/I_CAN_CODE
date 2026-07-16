@@ -1,0 +1,211 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f9f9f5;
+    color: #333;
+    font-size: medium;
+    font-family: "Cairo", sans-serif;
+}
+.nav-bar {
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 25px;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+}
+.logo img {
+    width: 130px;
+    height: auto;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links li a {
+    text-decoration: none;
+    color: #626060;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+.nav-links li a:hover {
+    color: green;
+}
+.button-nav {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    font-family: "Cairo", sans-serif;
+}
+.button-nav:hover {
+    color: darkgreen;
+}
+
+.container {
+    padding-top: 150px;
+
+    display: flex;
+    /* flex-direction: row-reverse; */
+    /* flex-direction: row; */
+    justify-content: space-evenly;
+    /* gap: 50px; */
+    /* align-items: center; */
+    /* gap: 150px; */
+    /* width: 100%; */
+    /* max-width: 1200px; */
+    /* margin: 0px auto; */
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    /* align-items: flex-start; */
+    align-items: flex-start;
+    justify-content: center;
+    /* align-items: center; */
+    text-align: center;
+    /* background-color: #fff11f; */
+    width: 550px;
+    font-size: smaller;
+}
+.header h1 {
+    font-weight: 400;
+    font-family: "Cairo", sans-serif;
+    font-size: 45px;
+    color: rgb(49, 145, 49);
+    margin-bottom: 20px;
+    line-height: 1.2;
+    /* text-align: left; */
+    /* width: 100%; */
+}
+.header p {
+    line-height: 1.4;
+    font-family: "Cairo", sans-serif;
+    font-size: 19px;
+    color: #555555;
+    /* text-align: left; */
+    margin-bottom: 30px;
+    direction: rtl;
+    /* width: 100%; */
+}
+.container img {
+    max-width: 550px;
+    height: auto;
+    transition: all 0.3s ease;
+}
+.container img:hover{
+    transform: scale(1.5);
+}
+.button {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    cursor: pointer;
+    font-size: 18px;
+    font-family: "Cairo", sans-serif;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    /* align-self: flex-start; */
+}
+.button:hover {
+    color: darkgreen;
+}
+.company-group {
+    background-color: #ffffff;
+    padding: 60px 20px;
+    width: 100%;
+}
+
+.company-container {
+    /* max-width: 1200px; */
+    margin: 0 auto;
+    width: 100%;
+    /* display: flex;
+    flex-direction: column;
+    align-items: center; */
+}
+.text {
+    /* background-color: #2c7a42; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    /* flex-direction: column; */
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* width: 100%; */
+}
+
+.company-container h2 {
+    font-family: "Cairo", sans-serif;
+    font-size: 32px;
+    color: #2c7a42;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+.company-container p {
+    font-size: medium;
+    color: #4a4a4a;
+    line-height: 1.4;
+    text-align: center;
+    direction: rtl;
+    margin-bottom: 22px;
+    font-weight: 600;
+    word-spacing: normal;
+    width: 70%;
+    /* text-align: center; */
+}
+.icon-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90px;
+    height: 90px;
+    background-color: #2c7a42;
+    color: #ffffff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 25px;
+    transition: all 0.3s ease;
+    position: fixed;
+    bottom: 40px;
+    left: 30px;
+}
+.icon-btn i {
+    color: #ffffff;
+}
+.icon-btn:hover {
+    transform: scale(1.1);
+}
+
+.contatct_container {
+    display: flex;
+    /* background-color: #2c7a42; */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: auto;
+}
+
+.contact_card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}

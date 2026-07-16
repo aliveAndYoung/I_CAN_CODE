@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            nav {
+                background-color: #dec1c1;
+                color: #000000;
+            }
+            ul {
+                /* list-style-type: none; */
+                display: flex;
+                margin: 0;
+                padding: 0;
+            }
+            li {
+                /* display: inline-block; */
+                margin-right: 10px;
+                list-style: none;
+                position: relative;
+            }
+            li > ul {
+                visibility: hidden;
+                position: absolute;
+                /* top: 100%; */
+                /* left: 0; */
+                background-color: #661c1c;
+                padding: 0;
+                margin: 0;
+            }
+            a {
+                color: #000000;
+                text-decoration: none;
+            }
+            a:hover {
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li id="services">
+                    <a href="#">Services</a>
+                    <ul id="services-menu">
+                        <li><a href="#">Service 1</a></li>
+                        <li><a href="#">Service 2</a></li>
+                        <li><a href="#">Service 3</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <script>
+            const services = document.getElementById("services");
+            const servicesMenu = document.getElementById("services-menu");
+            services.addEventListener("mouseover", () => {
+                servicesMenu.style.visibility = "visible";
+            });
+            services.addEventListener("mouseout", () => {
+                servicesMenu.style.visibility = "hidden";
+            });
+        </script>
+    </body>
+</html>

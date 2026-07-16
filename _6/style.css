@@ -1,0 +1,13 @@
+/* p{
+color: red;
+} */
+.the_body {
+    color: blue;
+    background-color: red;
+    background-image: url("download.jpeg");
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: contain    ;
+    
+    /* background-attachment: local; */
+}

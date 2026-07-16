@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>المعتمد جروب - صيانة الأجهزة المنزلية | 19580</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    /* Premium Modern Tech/Corporate UI Palette */
+    :root {
+      --primary: #1e3a8a;       /* Deep Corporate Blue */
+      --primary-hover: #1d4ed8; /* Vibrant Accent Blue */
+      --secondary: #0f172a;     /* Dark Slate */
+      --accent: #f59e0b;        /* Premium Amber/Gold */
+      --bg-light: #f8fafc;      /* Crisp Off-White */
+      --text-main: #334155;     /* Balanced Text Gray */
+      --text-muted: #64748b;    /* Light Slate Gray */
+      --card-radius: 14px;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-light);
+      color: var(--text-main);
+      line-height: 1.8;
+    }
+
+    /* Polished Header Styles */
+    header {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #e2e8f0;
+      padding: 16px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+    }
+
+    .logo-brand {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo-brand span {
+      background: var(--primary);
+      color: white;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 32px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 15px;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .btn-action {
+      background-color: var(--primary);
+      color: white;
+      padding: 12px 28px;
+      border-radius: var(--card-radius);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 15px;
+      box-shadow: 0 4px 14px rgba(30, 58, 138, 0.2);
+      transition: all 0.2s ease;
+    }
+
+    .btn-action:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(30, 58, 138, 0.3);
+    }
+
+    /* Asymmetric Premium Hero Section */
+    .hero-section {
+      padding: 100px 8% 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 60px;
+      background: radial-gradient(circle at 10% 20%, rgba(241, 245, 249, 1) 0%, rgba(255, 255, 255, 1) 90%);
+    }
+
+    .hero-text {
+      max-width: 55%;
+    }
+
+    .hero-text h1 {
+      color: var(--secondary);
+      font-size: 42px;
+      font-weight: 900;
+      line-height: 1.4;
+      margin-top: 0;
+      margin-bottom: 24px;
+    }
+
+    .hero-text p {
+      font-size: 17px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .hero-graphic {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .abstract-box {
+      background: linear-gradient(135deg, var(--primary), #3b82f6);
+      width: 100%;
+      max-width: 400px;
+      height: 300px;
+      border-radius: 24px;
+      box-shadow: 0 20px 40px rgba(30, 58, 138, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    /* Grid Layout & Cards Styles */
+    .main-services {
+      padding: 80px 8%;
+      text-align: center;
+    }
+
+    .main-services h2 {
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--secondary);
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 60px;
+    }
+
+    .cards-wrapper {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .premium-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      padding: 40px 30px;
+      border-radius: var(--card-radius);
+      text-align: right;
+      box-shadow: 0 4px 6px rgba(15, 23, 42, 0.02);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .premium-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+      border-color: #bfdbfe;
+    }
+
+    .premium-card h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--secondary);
+      margin-top: 0;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .premium-card h3::before {
+      content: '';
+      display: inline-block;
+      width: 6px;
+      height: 24px;
+      background: var(--primary);
+      border-radius: 4px;
+    }
+
+    .premium-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin: 0;
+    }
+
+    /* Clean Corporate Footer */
+    footer {
+      background-color: var(--secondary);
+      color: #94a3b8;
+      padding: 60px 8% 40px;
+      font-size: 13px;
+    }
+
+    .footer-content {
+      text-align: center;
+      font-weight: 700;
+      color: #e2e8f0;
+      margin-bottom: 30px;
+    }
+
+    .legal-bar {
+      border-top: 2px solid #1e40af;
+      padding-top: 24px;
+      line-height: 2;
+    }
+
+    .legal-bar .title {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 14px;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    /* Fixed Clean Action Button */
+    .fixed-action {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      background-color: var(--primary);
+      color: white;
+      padding: 16px 24px;
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 900;
+      font-size: 16px;
+      box-shadow: 0 10px 25px rgba(30, 58, 138, 0.4);
+      transition: transform 0.2s;
+    }
+
+    .fixed-action:hover {
+      transform: scale(1.05);
+      background-color: var(--primary-hover);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-brand">المعتمد جروب <span>مركز مستقل</span></div>
+    <nav>
+      <ul>
+        <li><a href="#hero">الرئيسية</a></li>
+        <li><a href="#services">خدمات الصيانة</a></li>
+      </ul>
+    </nav>
+    <a href="tel:19580" class="btn-action">الدعم الفني المباشر</a>
+  </header>
+
+  <section class="hero-section" id="hero">
+    <div class="hero-text">
+      <h1>مركز صيانة هندسي متكامل لجميع الأجهزة المنزلية</h1>
+      <p>نوفر حلولاً فورية وموثوقة لإصلاح الأعطال المنزلية المعقدة في نفس اليوم. نعمل بكفاءة عالية عبر شبكة فنيين مستقلين وخبراء لتقديم أعلى مستويات الجودة والضمان الموثق.</p>
+      <br>
+      <a href="tel:19580" class="btn-action">📞 اتصل الآن — 19580</a>
+    </div>
+    <div class="hero-graphic">
+      <div class="abstract-box">Professional Service Team</div>
+    </div>
+  </section>
+
+  <section class="main-services" id="services">
+    <h2>خدمات الدعم الفني المتخصصة</h2>
+    <p class="section-subtitle">حلول إصلاح ذكية ومعتمدة تحت إشراف نخبة من المهندسين الفنيين</p>
+    
+    <div class="cards-wrapper">
+      <div class="premium-card">
+        <h3>أنظمة التبريد والثلاجات</h3>
+        <p>تشخيص وإصلاح أنظمة الدفروست المتطورة، شحن الفريون بمواصفات المصنع الأصلية، وتغيير الضواغط التالفة مع تقديم فترات ضمان موثقة.</p>
+      </div>
+      <div class="premium-card">
+        <h3>الغسالات وأجهزة التنظيف</h3>
+        <p>صيانة الغسالات الأوتوماتيكية بالكامل وغسالات الأطباق، معالجة مشكلات دوائر الطرد ومحركات الحركة، وتحديث كروت التحكم الرقمية.</p>
+      </div>
+      <div class="premium-card">
+        <h3>أجهزة التجميد الأفقي والرأسي</h3>
+        <p>معالجة سريعة لمشكلات تسريب التبريد الداخلي للديب فريزر، استبدال الحساسات الحرارية الرقمية لضمان عمل الجهاز بأعلى درجات الكفاءة.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      © 2026 المعتمد جروب للصيانة — جميع الحقوق محفوظة
+    </div>
+    <div class="legal-bar">
+      <span class="title">⚖️ إخلاء المسؤولية القانوني — Legal Disclaimer</span>
+      <strong>المعتمد جروب هو مركز صيانة حرة مستقل وغير تابع لأي ماركة تجارية أو وكيل رسمي معتمد.</strong> 
+      إن استخدام أو ذكر أي أسماء تجارية في هذا الموقع يهدف بصورة أساسية إلى توضيح نوعية وطبيعة الأجهزة التي يتخصص فريقنا المستقل في صيانتها وإصلاحها داخل السوق المصري، ولا يعني وجود أي رعاية أو رخصة تجارية من تلك الشركات المصنعة.
+    </div>
+  </footer>
+
+  <a href="tel:19580" class="fixed-action">📞 حجز موعد صيانة | 19580</a>
+
+</body>
+</html>

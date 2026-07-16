@@ -1,0 +1,42 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+    background: #fafafa;
+}
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+}
+
+/* Simple Form Layout */
+form {
+    flex: 1;
+    background: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    height: fit-content;
+}
+.form-group {
+    margin-bottom: 12px;
+}
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+input,
+textarea {
+    width: 100%;
+    padding: 6px;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+}

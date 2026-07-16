@@ -1,0 +1,286 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f9f9f5;
+    color: #333;
+    font-size: medium;
+    font-family: "Cairo", sans-serif;
+}
+.nav-bar {
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 25px;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+}
+.logo img {
+    width: 130px;
+    height: auto;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links li a {
+    text-decoration: none;
+    color: #626060;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+.nav-links li a:hover {
+    color: green;
+}
+.button-nav {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    font-family: "Cairo", sans-serif;
+}
+.button-nav:hover {
+    color: darkgreen;
+}
+section {
+    width: 100%;
+}
+
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 150px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0px auto;
+    justify-content: S;
+    padding: 50px 20px;
+    margin-top: 150px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: center;
+    width: 100%;
+}
+.header h1 {
+    font-weight: 700;
+    font-family: "Cairo", sans-serif;
+    font-size: 45px;
+    color: rgb(49, 145, 49);
+    margin-bottom: 20px;
+    text-align: left;
+    width: 100%;
+}
+.header p {
+    line-height: 1.7;
+    font-family: "Cairo", sans-serif;
+    font-size: 19px;
+    color: #555555;
+    text-align: left;
+    margin-bottom: 30px;
+    direction: rtl;
+    width: 100%;
+}
+.container img {
+    max-width: 500px;
+    height: auto;
+}
+.button {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    cursor: pointer;
+    font-size: 18px;
+    font-family: "Cairo", sans-serif;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    align-self: flex-end;
+}
+.button:hover {
+    color: darkgreen;
+}
+.company-group {
+    background-color: #ffffff;
+    padding: 60px 20px;
+    width: 100%;
+}
+
+.company-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.company-container h2 {
+    font-family: "Cairo", sans-serif;
+    font-size: 32px;
+    color: #2c7a42;
+    text-align: center;
+    margin-bottom: 35px;
+    font-weight: 700;
+}
+.company-container p {
+    font-size: 19px;
+    color: #4a4a4a;
+    line-height: 1.9;
+    text-align: center;
+    direction: rtl;
+    margin-bottom: 22px;
+    word-spacing: normal;
+}
+.icon-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90px;
+    height: 90px;
+    background-color: #2c7a42;
+    color: #ffffff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 25px;
+    transition: all 0.3s ease;
+    position: fixed;
+    bottom: 40px;
+    left: 30px;
+}
+.icon-btn i {
+    color: #ffffff;
+}
+.icon-btn:hover {
+    transform: scale(1.1);
+}
+/* ======================================== */
+/* CONACT SECTION */
+/* ======================================== */
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px;
+    
+    /* flex-direction: row; */
+    /* align-items: stretch; */
+    /* width: 100%; */
+    /* max-width: 1300px; */
+}
+.green-card {
+    /* background-color: rgb(0, 146, 70); */
+    background-color: #269044;
+    color: white;
+    align-self: flex-start;
+    /* gap: 20px; */
+    text-align: center;
+    width: 400px;
+    /* height: 300px; */
+    padding: 50px;
+}
+.green-card h4 {
+    text-align: right;
+    font-size:xx-large;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.green-card p {
+    margin: 10px  0px;
+    font-size: medium;
+    direction: rtl;
+    text-align: right;
+    line-height: 1.4;
+}
+.green-card .call-us {
+    border-radius: 50px;
+    /* background-color: #5cb85c; */
+    background-color: rgba(235, 235, 235 , 0.3);
+    border: none;
+    font-size: 20px;
+    color: #ffffff;
+    margin-top: 15px;
+    padding: 5px 25px;
+    transition: all 0.3s ease;
+}
+.green-card .call-us:hover {
+    background-color: white;
+    cursor: pointer;
+    color: rgb(50, 129, 50);
+}
+.iconn{
+    width: 40px;
+    height: 40px;
+    font-size: 40px;
+    background-color: rgb(255, 226, 231);
+    padding: 15px;
+    color: green;
+    border-radius: 50%;
+
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    color: #333;
+    justify-content: center;
+    align-items: center;
+    
+    /* padding: 50px 40px; */
+    /* padding: auto; */
+    width: 300px;
+    padding: 20px;
+    height: 450px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    gap: 25px;
+    border: 1px solid #f0f0f0;
+}
+.card h4 {
+    color: #2c7a42;
+    font-size: large;
+}
+.card p {
+    line-height: 1.4;
+    font-weight: 350;
+}
+.card:hover {
+    transform: scale(1.1);
+    transition: all 0.5s ease;
+}
+.button_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    /* background-color: #592690; */
+    /* width:500px; */
+}
+.button-call {
+    border-radius: 50px;
+    border: none;
+    background-color: green;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 40px;
+    font-size: medium;
+    transition: all 0.3s ease;
+}
+.button-call:hover {
+    color: transparent;
+    background-color: green;
+    transform: scale(1.1);
+}

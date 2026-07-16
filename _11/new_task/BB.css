@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+.hero {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(to top right, #e601ff , #c983e3 , #fdc8c8);
+
+    padding: 20px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero-text {
+    font-size: 100px;
+    color: white;
+    letter-spacing: 15px;
+    transition:
+        transform 0.5s,
+        text-shadow 0.5s;
+    cursor: pointer;
+}
+
+.hero-text:hover {
+    transform: scale(1.15);
+    text-shadow: 10px 10px 18px rgba(0, 0, 0, 1);
+}
+
+.hero-subtext {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.hero-btn {
+    padding: 15px 40px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: white;
+    color: #ff9a9e;
+}

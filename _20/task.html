@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Simple Masonry Photo Grid</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                background-color: #f0f0f0;
+                padding: 16px;
+            }
+
+            /* --- The Clean Multi-Column Container --- */
+            .photo-masonry {
+                column-count: 2; /* 2 columns on mobile devices */
+                column-gap: 12px;
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+            /* --- Bare Image Treatment --- */
+            .photo-masonry img {
+                width: 100%;
+                height: auto;
+                margin-bottom: 12px; /* Vertical spacing between stacked images */
+                border-radius: 8px;
+                display: block;
+
+                /* Essential rule to prevent images breaking halfway across columns */
+                break-inside: avoid;
+
+                /* Hover prep */
+                border: 4px solid transparent;
+                cursor: pointer;
+                transition: border-color 0.2s ease;
+            }
+
+            /* The simple hover effect requested */
+            .photo-masonry img:hover {
+                border-color: #c10101;
+            }
+
+            /* --- Responsive Breakpoints --- */
+            @media (min-width: 650px) {
+                .photo-masonry {
+                    column-count: 3;
+                    column-gap: 16px;
+                }
+                .photo-masonry img {
+                    margin-bottom: 16px;
+                }
+            }
+
+            @media (min-width: 1000px) {
+                .photo-masonry {
+                    column-count: 4;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="photo-masonry">
+            <img src="https://picsum.photos/id/10/500/750" alt="Image 1" />
+            <img src="https://picsum.photos/id/1015/500/350" alt="Image 2" />
+            <img src="https://picsum.photos/id/1016/500/500" alt="Image 3" />
+            <img src="https://picsum.photos/id/1025/500/800" alt="Image 4" />
+            <img src="https://picsum.photos/id/1035/500/400" alt="Image 5" />
+            <img src="https://picsum.photos/id/1039/500/650" alt="Image 6" />
+            <img src="https://picsum.photos/id/1050/500/300" alt="Image 7" />
+            <img src="https://picsum.photos/id/1062/500/700" alt="Image 8" />
+            <img src="https://picsum.photos/id/1084/500/550" alt="Image 9" />
+            <img src="https://picsum.photos/id/111/500/450" alt="Image 10" />
+            <img src="https://picsum.photos/id/122/500/900" alt="Image 11" />
+            <img src="https://picsum.photos/id/133/500/380" alt="Image 12" />
+        </div>
+    </body>
+</html>

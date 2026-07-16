@@ -1,0 +1,55 @@
+
+h1{
+    background-color: gray;
+    color: blue;
+    /* color: #1d2389;   */
+    /* hexadecimal */
+    /* color: rgb(255, 255, 0); */
+    /* color: rgba(255, 255, 0, 0.5); */
+    text-align: center;
+    /* text-align: left; */
+    /* text-align: right; */
+}
+.container{
+    background-color: gray;
+    color: black;
+    width: 250px;
+    height: 250px;
+    padding: 15px;
+    margin: auto;
+    border: 2px solid black;
+    
+    
+    /* text-transform: capitalize; */
+    /* text-transform: uppercase; */
+    /* text-transform: lowercase; */
+    text-transform: none;
+}
+.text{
+    /* text-align: justify; */
+    /* word-spacing: 18px; */
+    /* letter-spacing:3px ; */
+    /* line-height: 0.7; */
+    /* font-size: 15px ; */
+    /* font-size: larger ; */
+    /* font-size: smaller ; */
+    font-family:cursiv , Arial, sans-serif;
+}
+
+.arabic-text {
+  font-family: "Mada", sans-serif;
+  /* font-optical-sizing: auto; */
+  /* font-weight: <weight>; */
+  font-style: normal;
+  font-style: italic;
+}
+
+
+.rafik {
+  font-family: "Mada", sans-serif;
+  /* font-optical-sizing: auto; */
+  /* font-weight: <weight>; */
+  font-style: normal;
+  /* font-style: italic; */
+  font-style: oblique;
+}

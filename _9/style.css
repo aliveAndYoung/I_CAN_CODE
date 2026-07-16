@@ -1,0 +1,44 @@
+/* a{
+    text-decoration: none;
+    color: black;
+} */
+/* a:hover{
+    text-decoration: underline;
+    color: red; */
+    /* transition-duration: 2s; */
+/* } */
+/* a:visited{
+    text-decoration: wavy;
+    color: rgb(92, 92, 14);
+    /* transition-duration: 2s; 
+} */
+
+/* table{
+    border: solid 2px black;
+    text-align: center;
+}
+tr{
+    border: solid 2px black;
+}
+td{
+    border: solid 2px black;
+}
+th{
+    border: solid 2px black;
+}
+div{
+    /* overflow-x: auto; 
+} */
+
+p , h4 {
+    background-color: aquamarine;
+    margin: 2px;
+    display: inline;
+    text-align: center;
+}
+span{
+    text-align: center;
+    display: block;
+    background-color: red;
+    margin: 2px;
+}

@@ -1,0 +1,31 @@
+.my_text{
+    color: blue;
+    text-align: center;
+    /* transition: 3s; */
+    transition-duration: 2s;
+    /* width: 100px;
+    height: 100px; */
+    /* background-color: yellow; */
+    /* background-color: yellow; */
+    /* transition-property: background-color; */
+    /* transition-property: ; */
+    /* transition-delay:1s ; */
+    /* transition-behavior: smooth; */
+    /* transition-timing-function: ease-in; */
+    
+    margin-top:100px ;
+    height: 100px;
+    /* text-shadow: -5px -5px 10px red; */
+    /* box-shadow: -5px -5px 1px blue; */
+    background-image:  linear-gradient(  to top left  , red ,orange ,green   );
+}
+
+
+.my_text:hover{
+    /* color: green; */
+    /* background-color: red; */
+    /* transform: scale(0.5 , 10 ); */
+    /* transform: rotate(-30deg); */
+    /* transform: skew(20deg); */
+    
+}

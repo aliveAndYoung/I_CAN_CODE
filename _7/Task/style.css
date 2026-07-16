@@ -1,0 +1,64 @@
+/* 1. CSS Backgrounds & Colors */
+body {
+    background-color: #d1d8e0; /* Page Background */
+    color: #2f3640; /* Default Text Color */
+}
+
+/* 2. CSS Selectors & The Box Model (Width, Margin, Padding, Border) */
+.main-card {
+    background-color: #ffffff; /* White card */
+    width: 450px; /* Width */
+    margin: 40px auto; /* Margin: Centers the box on the screen */
+    padding: 30px; /* Padding: Internal space */
+    border: 5px solid #4b6584; /* Border: Thick solid frame */
+}
+
+/* 3. CSS Positioning (Aligning Content) */
+.center-text {
+    text-align: center;
+}
+
+.left-text {
+    text-align: left;
+}
+
+
+/* 4. Formatting Specific Elements */
+h1,
+h3 {
+    color: #4b6584; /* Specific Heading Colors */
+}
+
+span {
+    background-color: #fed330; /* Highlight color */
+    padding: 2px 8px;
+}
+
+table {
+    width: 100%;
+    /* border-collapse: collapse; */
+    margin-top: 10px;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+ul {
+    list-style-type: none; /* Removes bullets */
+    padding: 0;
+}
+
+input {
+    width: 80%;
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+.profile-img {
+    border-radius: 50%; /* Makes image circular */
+    margin-top: 10px;
+}

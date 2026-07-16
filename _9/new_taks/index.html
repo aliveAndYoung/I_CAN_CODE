@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>FixIt Pro | Expert Repair Shop</title>
+        <!-- Google Fonts: Roboto -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+            rel="stylesheet"
+        />
+        <!-- FontAwesome Icons -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1><i class="fas fa-tools"></i> FixIt Pro</h1>
+            <p>Your Trusted Neighborhood Repair Experts</p>
+        </header>
+
+        <main>
+            <!-- Two Images Side by Side -->
+            <section class="gallery">
+                <img
+                    src="https://i.pinimg.com/736x/d5/42/23/d5422386ea48b7187e7f281fd1132702.jpg"
+                    alt="Repair Work 1"
+                    class="side-img"
+                />
+                <img
+                    src="https://i.pinimg.com/736x/d5/42/23/d5422386ea48b7187e7f281fd1132702.jpg"
+                    alt="Repair Work 2"
+                    class="side-img"
+                />
+            </section>
+
+            <!-- Wide Table with X-Axis Overflow -->
+            <section class="pricing">
+                <h2>Our Service Rates</h2>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Service Type</th>
+                                <th>Inspection Fee</th>
+                                <th>Labor (per hr)</th>
+                                <th>Parts Warranty</th>
+                                <th>Turnaround Time</th>
+                                <th>Express Option</th>
+                                <th>Home Service</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Phone Repair</td>
+                                <td>$20</td>
+                                <td>$45</td>
+                                <td>90 Days</td>
+                                <td>1-2 Days</td>
+                                <td>Available</td>
+                                <td>Yes</td>
+                            </tr>
+                            <tr>
+                                <td>Laptop Repair</td>
+                                <td>$40</td>
+                                <td>$65</td>
+                                <td>180 Days</td>
+                                <td>3-5 Days</td>
+                                <td>Available</td>
+                                <td>No</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Message Form -->
+            <section class="contact">
+                <h2>Send us a Message</h2>
+                <form>
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                    />
+
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                    />
+
+                    <label for="message">Issue Description</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Describe the problem..."
+                    ></textarea>
+
+                    <button type="submit" class="btn-submit">
+                        Submit Request
+                    </button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 FixIt Pro Repair Shop. All rights reserved.</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,39 @@
+.container{
+    background-color: green;
+    height: 400px;
+    display: flex;
+    /* flex-direction: column-reverse  ; */
+    /* flex-direction: column  ; */
+    /* flex-wrap: wrap; */
+
+    flex-flow: column wrap;
+
+
+    /* justify-content: center; */
+    /* justify-content: space-evenly; */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+
+    /* align-items: center; */
+    /* align-items: flex-end; */
+    /* align-items: stretch; */
+    /* align-items: baseline; */
+
+    /* align-content: center; */
+    /* align-content: flex-end; */
+    /* align-content: stretch; */
+    /* align-content: space-between; */
+    /* align-content: space-evenly; */
+    /* align-content: space-around; */
+
+    gap: 50px;
+    
+
+}
+.container div {
+    background-color: red;
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    text-align: center;
+}
