@@ -1,0 +1,390 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- روابط خط Cairo من جوجل -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+        <title>RaFik-Service</title>
+    </head>
+    <body>
+        <!-- NAVBAR -->
+        <nav class="nav">
+            <div class="logo-container">
+                <img src="../assets/raf.jpg" width="60" alt="" />
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="links-container" id="links-container">
+                <ul class="links">
+                    <li><a href="../"> الرئيسية</a></li>
+                    <li><a href="../who_are_we/">من نحن </a></li>
+                    <li class="dropdown">
+                        <a>خدماتنا</a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="../parts"> قطع الغيار</a>
+                            </li>
+                            <li class="dropdown_2">
+                                <a>صيانه الاجهزه المنزليه</a>
+                                <ul class="dropdown-menu_2">
+                                    <li><a href="">شاشات التلفزيون</a></li>
+                                    <li><a href="">شاشات الكمبيوتر</a></li>
+                                    <li><a href="">شاشات الكمبيوتر</a></li>
+                                    <li><a href="">شاشات الكمبيوتر</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="../reviews/">اراء العملاء</a></li>
+                    <li><a class="active">المدونة</a></li>
+                    <li><a href="../contact_us/">تواصل بنا</a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- END NAVBAR -->
+        <!-- CALL US FIXED BUTTON -->
+
+        <button class="call-us">
+            <a href="tel:19580">
+                <img src="../assets/phone.png" alt="phone icon" />
+            </a>
+        </button>
+        <!-- END CALL US FIXED BUTTON -->
+        <!-- WHATSAPP FIXED BUTTON -->
+        <a
+            href="https://wa.me/201289966660"
+            class="fixed-contact-link whatsapp-link"
+            target="_blank"
+        >
+            <img src="../assets/apple.png" alt="WhatsApp" />
+        </a>
+        <!-- END WHATSAPP FIXED BUTTON -->
+        <!doctype html>
+        <html lang="ar" dir="rtl">
+            <head>
+                <meta charset="UTF-8" />
+                <meta
+                    name="viewport"
+                    content="width=device-width, initial-scale=1.0"
+                />
+                <title>مدونة الصيانة والنصائح</title>
+
+                <!-- Font Awesome للأيقونات -->
+                <link
+                    rel="stylesheet"
+                    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+                />
+                <!-- ربط ملف الـ CSS -->
+                <link rel="stylesheet" href="style.css" />
+            </head>
+            <body>
+                <!-- ==========================================
+       قسم المدونة الرئيسي
+       ========================================== -->
+                <section class="blog-section">
+                    <div class="blog-container">
+                        <!-- رأس القسم -->
+                        <div class="blog-header">
+                            <span class="section-tag"
+                                ><i class="fa-solid fa-newspaper"></i> نصائح
+                                وإرشادات الصيانة</span
+                            >
+                            <h2>دليلك الفني لصيانة وتطوير عمر أجهزتك</h2>
+                            <p>
+                                مقالات متخصصة تشرح لك كيفية التعامل مع الأعطال
+                                الشائعة والحفاظ على كفاءة الأجهزة المنزلية
+                            </p>
+                        </div>
+
+                        <!-- شبكة الكروت -->
+                        <div class="blog-grid">
+                            <!-- مقال 1: الثلاجات والديب فريزر -->
+                            <article class="blog-card">
+                                <div class="card-image">
+                                    <span class="badge">ثلاجات وديب فريزر</span>
+                                    <img
+                                        src="../assets/f1.jpg"
+                                        alt="صيانة الثلاجات"
+                                    />
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <span
+                                            ><i
+                                                class="fa-regular fa-calendar"
+                                            ></i>
+                                            25 يوليو 2026</span
+                                        >
+                                        <span
+                                            ><i class="fa-regular fa-clock"></i>
+                                            قراءة 3 دقائق</span
+                                        >
+                                    </div>
+                                    <h3>
+                                        دليل الأعطال الشائعة للثلاجات والديب
+                                        فريزر وكيفية الحفاظ عليها
+                                    </h3>
+                                    <p>
+                                        ضعف التبريد وتراكم الثلج من المشاكل
+                                        الأكثر انتشاراً، تعرف على الحلول
+                                        والوقاية...
+                                    </p>
+
+                                    <button
+                                        class="read-more-btn"
+                                        onclick="openArticle('article-fridge')"
+                                    >
+                                        اقرأ المقال كاملاً
+                                        <i class="fa-solid fa-arrow-left"></i>
+                                    </button>
+                                </div>
+                            </article>
+
+                            <!-- مقال 2: الغسالات وغسالات الأطباق -->
+                            <article class="blog-card">
+                                <div class="card-image">
+                                    <span class="badge">غسالات وأطباق</span>
+                                    <img
+                                        src="../assets/images (1).jpg"
+                                        alt="صيانة الغسالات"
+                                    />
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <span
+                                            ><i
+                                                class="fa-regular fa-calendar"
+                                            ></i>
+                                            24 يوليو 2026</span
+                                        >
+                                        <span
+                                            ><i class="fa-regular fa-clock"></i>
+                                            قراءة 4 دقائق</span
+                                        >
+                                    </div>
+                                    <h3>
+                                        أسرار الصيانة الدورية للغسالات وغسالات
+                                        الأطباق وتجنب الأعطال
+                                    </h3>
+                                    <p>
+                                        حلول مشاكل عدم طرد المياه والاهتزاز
+                                        العنيف ورائحة الغسيل غير المرغوبة...
+                                    </p>
+
+                                    <button
+                                        class="read-more-btn"
+                                        onclick="openArticle('article-washers')"
+                                    >
+                                        اقرأ المقال كاملاً
+                                        <i class="fa-solid fa-arrow-left"></i>
+                                    </button>
+                                </div>
+                            </article>
+
+                            <!-- مقال 3: الشاشات -->
+                            <article class="blog-card">
+                                <div class="card-image">
+                                    <span class="badge">شاشات وتلفزيون</span>
+                                    <img
+                                        src="../assets/images (2).jpg"
+                                        alt="صيانة الشاشات"
+                                    />
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <span
+                                            ><i
+                                                class="fa-regular fa-calendar"
+                                            ></i>
+                                            20 يوليو 2026</span
+                                        >
+                                        <span
+                                            ><i class="fa-regular fa-clock"></i>
+                                            قراءة 3 دقائق</span
+                                        >
+                                    </div>
+                                    <h3>
+                                        كيف تحمي شاشتك Smart / LED من الأعطال
+                                        المفاجئة؟
+                                    </h3>
+                                    <p>
+                                        تشخيص مشكلة الشاشة السوداء مع وجود الصوت
+                                        والطريقة الصحيحة لتنظيف البانل...
+                                    </p>
+
+                                    <button
+                                        class="read-more-btn"
+                                        onclick="openArticle('article-screens')"
+                                    >
+                                        اقرأ المقال كاملاً
+                                        <i class="fa-solid fa-arrow-left"></i>
+                                    </button>
+                                </div>
+                            </article>
+
+                            <!-- مقال 4: التكييفات -->
+                            <article class="blog-card">
+                                <div class="card-image">
+                                    <span class="badge">تكييفات الهواء</span>
+                                    <img
+                                        src="../assets/images.jpg"
+                                        alt="صيانة التكييفات"
+                                    />
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <span
+                                            ><i
+                                                class="fa-regular fa-calendar"
+                                            ></i>
+                                            18 يوليو 2026</span
+                                        >
+                                        <span
+                                            ><i class="fa-regular fa-clock"></i>
+                                            قراءة 3 دقائق</span
+                                        >
+                                    </div>
+                                    <h3>
+                                        دليل تجهيز التكييف للعمل بكفاءة عالية
+                                        وتوفير استهلاك الكهرباء
+                                    </h3>
+                                    <p>
+                                        كيف تتجنب ضعف التبريد وتسريب المياه
+                                        الداخلي قبل بداية فصل الصيف...
+                                    </p>
+
+                                    <button
+                                        class="read-more-btn"
+                                        onclick="openArticle('article-ac')"
+                                    >
+                                        اقرأ المقال كاملاً
+                                        <i class="fa-solid fa-arrow-left"></i>
+                                    </button>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==========================================
+       النافذة المنبثقة (MODAL POPUP)
+       ========================================== -->
+                <div id="articleModal" class="modal-overlay">
+                    <div class="modal-content">
+                        <button class="close-btn" onclick="closeArticle()">
+                            &times;
+                        </button>
+                        <div id="modalBody">
+                            <!-- يتم تحميل نص المقالة هنا عن طريق الجافاسكريبت -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ربط ملف الـ JS -->
+                <footer class="site-footer">
+                    <!-- الشريط العرضي العلوي -->
+
+                    <!-- محتوى الفوتر الرئيسي -->
+                    <div class="footer-container">
+                        <!-- العمود الأول: الشعار والوصف -->
+                        <div class="footer-col footer-about">
+                            <div class="footer-logo">
+                                <!-- استبدل logo.png بمسار اللوجو الخاص بك -->
+                                <img src="../assets/raf.jpg" alt="Logo" />
+                            </div>
+                            <p class="about-text">
+                                متخصصون في صيانة جميع الأجهزة المنزلية من
+                                الغسالات والثلاجات والتكيفات وشاشات التلفزيون
+                                والميكروفات مع أفضل فنيين الصيانة في مصر.
+                            </p>
+                        </div>
+
+                        <!-- العمود الثاني: روابط سريعة -->
+                        <div class="footer-col footer-links">
+                            <h3>روابط سريعة</h3>
+                            <ul>
+                                <li><a href="#">الرئيسية</a></li>
+                                <li><a href="#">عن الشركة</a></li>
+                                <li><a href="#">خدماتنا</a></li>
+                                <li><a href="#">آراء العملاء</a></li>
+                                <li><a href="#">المدونة</a></li>
+                                <li><a href="#">تواصل معنا</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- العمود الثالث: تواصل معنا -->
+                        <div class="footer-col footer-contact">
+                            <h3>تواصل معنا</h3>
+                            <ul class="contact-info">
+                                <!-- خط ساخن 1 -->
+                                <li>
+                                    <i class="fa-solid fa-headset"></i>
+                                    <span
+                                        >الخط الساخن:
+                                        <a href="tel:19580">19580</a></span
+                                    >
+                                </li>
+                                <!-- خط ساخن 2 -->
+                                <li>
+                                    <i class="fa-solid fa-phone-flip"></i>
+                                    <span
+                                        >الخط الساخن:
+                                        <a href="tel:16507">16507</a></span
+                                    >
+                                </li>
+                                <!-- واتساب -->
+                                <li>
+                                    <i
+                                        class="fa-brands fa-whatsapp whatsapp-icon"
+                                    ></i>
+                                    <span
+                                        >واتساب:
+                                        <a
+                                            href="https://wa.me/201289966660"
+                                            target="_blank"
+                                            >01289966660</a
+                                        ></span
+                                    >
+                                </li>
+                                <li>
+                                    <i
+                                        class="fa-brands fa-whatsapp whatsapp-icon"
+                                    ></i>
+                                    <span
+                                        >واتساب:
+                                        <a
+                                            href="https://wa.me/201063646662"
+                                            target="_blank"
+                                            >01063646662</a
+                                        ></span
+                                    >
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- الشريط السفلي للحقوق -->
+                    <div class="footer-bottom">
+                        <p>جميع الحقوق محفوظة © RaFik-Service 2026</p>
+                    </div>
+                </footer>
+                <script src="script.js"></script>
+            </body>
+        </html>
+    </body>
+</html>

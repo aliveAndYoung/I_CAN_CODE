@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Customer Reviews Slider</title>
+        <style>
+            body {
+                margin: 0;
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-color: #f8f9fa;
+                font-family:
+                    system-ui,
+                    -apple-system,
+                    sans-serif;
+            }
+
+            /* Outer Slider Container */
+            .review-slider {
+                display: flex;
+                width: 360px;
+                height: 220px;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                scroll-behavior: smooth;
+                border-radius: 16px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+                cursor: grab;
+                scrollbar-width: none; /* Hide scrollbars */
+                -ms-overflow-style: none;
+            }
+
+            .review-slider::-webkit-scrollbar {
+                display: none;
+            }
+
+            .review-slider:active {
+                cursor: grabbing;
+            }
+
+            /* Review Card Styling */
+            .review-card {
+                flex: 0 0 100%; /* Show one card at a time */
+                box-sizing: border-box;
+                padding: 30px;
+                background: #ffffff;
+                scroll-snap-align: start;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                user-select: none;
+            }
+
+            .quote-icon {
+                font-size: 2rem;
+                color: #007aff;
+                line-height: 1;
+                margin-bottom: 8px;
+            }
+
+            .review-text {
+                margin: 0;
+                color: #4a5568;
+                font-size: 1rem;
+                line-height: 1.5;
+            }
+
+            .customer-name {
+                margin: 0;
+                font-weight: 700;
+                font-size: 0.95rem;
+                color: #1a202c;
+                text-align: right;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Slider -->
+        <div class="review-slider">
+            <div class="review-card">
+                <div class="quote-icon">“</div>
+                <p class="review-text">
+                    The quality completely surpassed my expectations! Fast
+                    delivery and great support.
+                </p>
+                <h4 class="customer-name">— Sarah Jenkins</h4>
+            </div>
+
+            <div class="review-card">
+                <div class="quote-icon">“</div>
+                <p class="review-text">
+                    Super clean design and extremely easy to use. I recommend
+                    this to everyone.
+                </p>
+                <h4 class="customer-name">— Michael Chen</h4>
+            </div>
+
+            <div class="review-card">
+                <div class="quote-icon">“</div>
+                <p class="review-text">
+                    An absolute game-changer for our daily workflow. Worth every
+                    single penny!
+                </p>
+                <h4 class="customer-name">— Alex Rivera</h4>
+            </div>
+        </div>
+
+        <script>
+            const slider = document.querySelector(".review-slider");
+
+            // --- AUTO SLIDE (Every 5 seconds) ---
+            setInterval(() => {
+                const isAtEnd =
+                    slider.scrollLeft + slider.clientWidth >=
+                    slider.scrollWidth - 5;
+                slider.scrollLeft = isAtEnd
+                    ? 0
+                    : slider.scrollLeft + slider.clientWidth;
+            }, 5000);
+
+            // --- MOUSE DRAG / SWIPE LOGIC ---
+            let isDown = false,
+                startX,
+                scrollLeft;
+
+            slider.addEventListener("mousedown", (e) => {
+                isDown = true;
+                startX = e.pageX - slider.offsetLeft;
+                scrollLeft = slider.scrollLeft;
+            });
+
+            slider.addEventListener("mouseleave", () => (isDown = false));
+            slider.addEventListener("mouseup", () => (isDown = false));
+
+            slider.addEventListener("mousemove", (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - slider.offsetLeft;
+                slider.scrollLeft = scrollLeft - (x - startX) * 1.5;
+            });
+        </script>
+    </body>
+</html>

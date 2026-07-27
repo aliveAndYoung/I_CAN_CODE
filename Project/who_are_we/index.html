@@ -1,0 +1,328 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- روابط خط Cairo من جوجل -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+        <title>RaFik-Service</title>
+    </head>
+    <body>
+        <!-- NAVBAR -->
+        <nav class="nav">
+            <div class="logo-container">
+                <img src="../assets/raf.jpg" width="60" alt="" />
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="links-container" id="links-container">
+                <ul class="links">
+                    <li><a href="../"> الرئيسية</a></li>
+                    <li><a class="active">من نحن </a></li>
+                    <li class="dropdown">
+                        <a>خدماتنا</a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="../parts"> قطع الغيار</a>
+                            </li>
+                            <li class="dropdown_2">
+                                <a>صيانه الاجهزه المنزليه</a>
+                                <ul class="dropdown-menu_2">
+                                    <li><a href="">شاشات التلفزيون</a></li>
+                                    <li><a href="">شاشات الكمبيوتر</a></li>
+                                    <li><a href="">شاشات الكمبيوتر</a></li>
+                                    <li><a href="">شاشات الكمبيوتر</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="../reviews/">اراء العملاء</a></li>
+                    <li><a href="../blog/">المدونة</a></li>
+                    <li><a href="../contact_us/">تواصل بنا</a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- END NAVBAR -->
+
+        <!-- CALL US FIXED BUTTON -->
+
+        <button class="call-us">
+            <a href="tel:19580">
+                <img src="../assets/phone.png" alt="phone icon" />
+            </a>
+        </button>
+
+        <!-- END CALL US FIXED BUTTON -->
+        <!-- WHATSAPP FIXED BUTTON -->
+        <a
+            href="https://wa.me/201289966660"
+            class="fixed-contact-link whatsapp-link"
+            target="_blank"
+        >
+            <img src="../assets/apple.png" alt="WhatsApp" />
+        </a>
+        <!-- END WHATSAPP FIXED BUTTON -->
+        <section class="about-section">
+            <div class="about-container">
+                <!-- النص والبيانات على اليمين -->
+                <div class="about-content">
+                    <div class="section-tag">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>من نحن</span>
+                    </div>
+
+                    <h2>عن شركة RaFik لصيانة الأجهزة المنزلية</h2>
+
+                    <p>
+                        تأسست شركة RaFik لصيانة الأجهزة المنزلية بهدف تقديم
+                        خدمات صيانة شاملة لكافة الأجهزة المنزلية بمهنية عالية
+                        واحترافية ترضي تطلعات عملائنا. نعتمد في عملنا على فريق
+                        من المهندسين المعتمدين والمُدربين على أحدث التقنيات، مع
+                        مراعاة أعلى معايير الجودة والسلامة.
+                    </p>
+                </div>
+
+                <!-- الصورة على اليسار -->
+                <div class="about-image">
+                    <img src="../assets/a1.jpg" alt="صيانة الأجهزة المنزلية" />
+                </div>
+            </div>
+        </section>
+        <section class="main-section">
+            <div class="flex-container">
+                <div class="main-card">
+                    <div class="card-icon-placeholder">
+                        <img
+                            src="../assets/quality-assurance.png"
+                            alt="مركز معتمد "
+                        />
+                    </div>
+                    <h3>مركز صيانة معتمد</h3>
+                    <p>جميع فروعنا مرخصة لضمان أعلى معايير الخدمة.</p>
+                </div>
+                <div class="main-card">
+                    <div class="card-icon-placeholder">
+                        <img
+                            src="../assets/plumber.png"
+                            alt="فنين اعلي كفاءه"
+                        />
+                    </div>
+                    <h3>مهندسون معتمدون</h3>
+                    <p>نخبة من الـخبراء المدربين على الصيانة المنزلية.</p>
+                </div>
+                <div class="main-card">
+                    <div class="card-icon-placeholder">
+                        <img
+                            src="../assets/service-center.png"
+                            alt="خدمه من المنزل"
+                        />
+                    </div>
+                    <h3>خدمة من المنزل</h3>
+                    <p>نصلك حتى باب منزلك دون حاجة لنقل الجهاز.</p>
+                </div>
+                <div class="main-card">
+                    <div class="card-icon-placeholder">
+                        <img
+                            src="../assets/product-management.png"
+                            alt="ضمان علي الصيانه"
+                        />
+                    </div>
+                    <h3>ضمان شامل</h3>
+                    <p>نقدم ضماناً حقيقياً على الصيانة وقطع الغيار.</p>
+                </div>
+                <div class="main-card">
+                    <div class="card-icon-placeholder">
+                        <img src="../assets/24.png" alt="خدمة من المنزل" />
+                    </div>
+                    <h3>اتصل بنا</h3>
+                    <p>دعم فني فوري واستشارات على مدار الساعة.</p>
+                </div>
+            </div>
+        </section>
+        <!-- WHY CHOOSE US SECTION -->
+        <section class="why-us-section">
+            <div class="why-us-container">
+                <!-- الجانب الأيمن: النصوص والكروت -->
+                <div class="why-us-content">
+                    <div class="why-us-header">
+                        <div class="why-us-badge">
+                            <img
+                                src="../assets/development.png"
+                                alt="مميزاتنا"
+                            />
+                            <span>مميزاتنا</span>
+                        </div>
+                        <!-- <h2 class="why-us-title">لماذا تختارون رفيق للصيانة ؟  </h2> -->
+                    </div>
+
+                    <!-- شبكة الكروت -->
+                    <div class="why-us-grid">
+                        <!-- الصف الأول: 3 كروت -->
+                        <div class="why-card">
+                            <div class="why-card-icon">
+                                <img src="./assets/car.png" alt="" />
+                            </div>
+                            <h3>صيانة فورية في جميع المحافظات</h3>
+                            <p>
+                                فريقنا موزع في كافة أنحاء مصر لتقديم خدمة عاجلة
+                                تصل إليكم خلال ساعات قليلة من الاتصال.
+                            </p>
+                        </div>
+
+                        <div class="why-card">
+                            <div class="why-card-icon">
+                                <img src="./assets/electrician.png" alt="" />
+                            </div>
+                            <h3>مهندسين معتمدون وضمان قطع أصلية</h3>
+                            <p>
+                                نضمن لكم العمل مع أفضل الخبراء واستبدال القطع
+                                التالفة بقطع غيار أصلية مع شهادة ضمان.
+                            </p>
+                        </div>
+
+                        <div class="why-card">
+                            <div class="why-card-icon">
+                                <img src="./assets/24-hours.png" alt="" />
+                            </div>
+                            <h3>دعم فني على مدار الساعة</h3>
+                            <p>
+                                متواجدون للاستشارات الفنية وحجز مواعيد الصيانة
+                                على مدار 24 ساعة.
+                            </p>
+                        </div>
+
+                        <!-- الصف الثاني: كاردين عراض (نصف ونصف) -->
+                        <div class="why-card why-card-bottom">
+                            <div class="why-card-icon">
+                                <img
+                                    src="./assets/quality-service.png"
+                                    alt=""
+                                />
+                            </div>
+                            <h3>تغطية شاملة لجميع الماركات</h3>
+                            <p>
+                                نتمتع بخبرة واسعة في صيانة أجهزة جميع الماركات
+                                العالمية مثل سامسونج، إل جي، بيكو، وايت ويل،
+                                توشيبا، زانوسي، وغيرها.
+                            </p>
+                        </div>
+
+                        <div class="why-card why-card-bottom">
+                            <div class="why-card-icon">
+                                <img src="./assets/home-repair.png" alt="" />
+                            </div>
+                            <h3>الراحة في منزلكم</h3>
+                            <p>
+                                لا حاجة لنقل الأجهزة؛ نخدمكم في المنزل بكل
+                                احترافية وسرعة.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الجانب الأيسر: الصورة (موجودة بعد المحتوى في الـ HTML لتظهر على اليسار مع الـ RTL) -->
+                <div class="why-us-image-wrapper">
+                    <img src="../assets/why.webp" alt="صيانة رفيق" />
+                </div>
+            </div>
+        </section>
+        <footer class="site-footer">
+            <!-- الشريط العرضي العلوي -->
+
+            <!-- محتوى الفوتر الرئيسي -->
+            <div class="footer-container">
+                <!-- العمود الأول: الشعار والوصف -->
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">
+                        <!-- استبدل logo.png بمسار اللوجو الخاص بك -->
+                        <img src="../assets/raf.jpg" alt="Logo" />
+                    </div>
+                    <p class="about-text">
+                        متخصصون في صيانة جميع الأجهزة المنزلية من الغسالات
+                        والثلاجات والتكيفات وشاشات التلفزيون والميكروفات مع أفضل
+                        فنيين الصيانة في مصر.
+                    </p>
+                </div>
+
+                <!-- العمود الثاني: روابط سريعة -->
+                <div class="footer-col footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#">الرئيسية</a></li>
+                        <li><a href="#">عن الشركة</a></li>
+                        <li><a href="#">خدماتنا</a></li>
+                        <li><a href="#">آراء العملاء</a></li>
+                        <li><a href="#">المدونة</a></li>
+                        <li><a href="#">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- العمود الثالث: تواصل معنا -->
+                <div class="footer-col footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <!-- خط ساخن 1 -->
+                        <li>
+                            <i class="fa-solid fa-headset"></i>
+                            <span
+                                >الخط الساخن:
+                                <a href="tel:19580">19580</a></span
+                            >
+                        </li>
+                        <!-- خط ساخن 2 -->
+                        <li>
+                            <i class="fa-solid fa-phone-flip"></i>
+                            <span
+                                >الخط الساخن:
+                                <a href="tel:16507">16507</a></span
+                            >
+                        </li>
+                        <!-- واتساب -->
+                        <li>
+                            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                            <span
+                                >واتساب:
+                                <a
+                                    href="https://wa.me/201289966660"
+                                    target="_blank"
+                                    >01289966660</a
+                                ></span
+                            >
+                        </li>
+                        <li>
+                            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                            <span
+                                >واتساب:
+                                <a
+                                    href="https://wa.me/201063646662"
+                                    target="_blank"
+                                    >01063646662</a
+                                ></span
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- الشريط السفلي للحقوق -->
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © RaFik-Service 2026</p>
+            </div>
+        </footer>
+    </body>
+</html>

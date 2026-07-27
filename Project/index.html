@@ -28,18 +28,28 @@
 
             <div class="links-container" id="links-container">
                 <ul class="links">
-                    <li><a href="" class="active"> الرئيسية</a></li>
-                    <li><a href="">من نحن </a></li>
+                    <li><a href="./" class="active"> الرئيسية</a></li>
+                    <li><a href="./who_are_we/">من نحن </a></li>
                     <li class="dropdown">
                         <a>خدماتنا</a>
                         <ul class="dropdown-menu">
-                            <li>صيانه الاجهزه المنزليه</li>
-                            <li>قطع الغيار</li>
+                            <li>
+                                <a href="./parts"> قطع الغيار</a>
+                            </li>
+                            <li class="dropdown_2">
+                                <a>صيانه الاجهزه المنزليه</a>
+                                <ul class="dropdown-menu_2">
+                                    <li><a href="">شاشات التلفزيون</a></li>
+                                    <li><a href="">شاشات الكمبيوتر</a></li>
+                                    <li><a href="">شاشات الكمبيوتر</a></li>
+                                    <li><a href="">شاشات الكمبيوتر</a></li>
+                                </ul>
+                            </li>
                         </ul>
                     </li>
-                    <li><a href="">اراء العملاء</a></li>
-                    <li><a href="">المدونة</a></li>
-                    <li><a href="">تواصل بنا</a></li>
+                    <li><a href="./reviews/">اراء العملاء</a></li>
+                    <li><a href="./blog/">المدونة</a></li>
+                    <li><a href="./contact_us/">تواصل بنا</a></li>
                 </ul>
             </div>
         </nav>
@@ -56,7 +66,7 @@
         <!-- END CALL US FIXED BUTTON -->
         <!-- WHATSAPP FIXED BUTTON -->
         <a
-            href="https://wa.me/201095095090"
+            href="https://wa.me/201289966660"
             class="fixed-contact-link whatsapp-link"
             target="_blank"
         >
@@ -134,10 +144,389 @@
                 </div>
             </div>
         </section>
+        <!-- SERVICES SECTION -->
+        <section class="services-section">
+            <div class="services-container">
+                <h2 class="services-main-title">خدماتنا المتكاملة</h2>
 
-        <section>
-            <h2>خدماتنا المتكاملة</h2>
+                <div class="services-grid">
+                    <!-- الكارد الأول: صيانة تلاجات -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper">
+                            <img src="./assets/card1.jpg" alt="صيانة تلاجات" />
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title">صيانة تلاجات</h3>
+                            <p class="service-desc">
+                                نصلح أعطال الثلاجات بسرعة فائقة مع فنيين محترفين
+                                وتوفير قطع غيار أصلية وضمان ممتد.
+                            </p>
+                            <a href="#" class="service-btn">
+                                <span>طلب الخدمة</span>
+                                <img
+                                    src="./assets/left.png"
+                                    alt="ايقونه طلب الخدمة"
+                                />
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- الكارد الثاني: صيانة غسالات الملابس -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper">
+                            <img
+                                src="./assets/card2.jpg"
+                                alt="صيانة غسالات الملابس"
+                            />
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title">صيانة غسالات الملابس</h3>
+                            <p class="service-desc">
+                                خدمة صيانة غسالات الملابس بجميع أنواعها، إصلاح
+                                فوري في المنزل باستخدام قطع غيار أصلية وضمان
+                                شامل.
+                            </p>
+                            <a href="#" class="service-btn">
+                                <span>طلب الخدمة</span>
+                                <img
+                                    src="./assets/left.png"
+                                    alt="ايقونه طلب الخدمة"
+                                />
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- الكارد الثالث: صيانة غسالات الأطباق -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper">
+                            <img
+                                src="./assets/card4.jpg"
+                                alt="صيانة غسالات الأطباق"
+                            />
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title">صيانة غسالات الأطباق</h3>
+                            <p class="service-desc">
+                                إصلاح جميع أعطال غسالات الصحون بسرعة وكفاءة في
+                                منزلك، مع توفير قطع غيار أصلية وضمان رسمي.
+                            </p>
+                            <a href="#" class="service-btn">
+                                <span>طلب الخدمة</span>
+                                <img
+                                    src="./assets/left.png"
+                                    alt="ايقونه طلب الخدمة"
+                                />
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- الكارد الرابع: صيانة ديب فريزر -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper">
+                            <img
+                                src="./assets/card3.jpg"
+                                alt="صيانة ديب فريزر"
+                            />
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title">صيانة ديب فريزر</h3>
+                            <p class="service-desc">
+                                خدمة صيانة الديب فريزر المنزلية والعمودية، حلول
+                                فورية للأعطال وضمان على جميع قطع الغيار.
+                            </p>
+                            <a href="#" class="service-btn">
+                                <span>طلب الخدمة</span>
+                                <img
+                                    src="./assets/left.png"
+                                    alt="ايقونه طلب الخدمة"
+                                />
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- الكارد الخامس: صيانة شاشات -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper">
+                            <img src="./assets/card6.jpg" alt="صيانة شاشات" />
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title">صيانة شاشات التلفزيون</h3>
+                            <p class="service-desc">
+                                فريق متخصص لصيانة شاشات التلفزيون LED وLCD،
+                                بجميع المقاسات والماركات، مع توفير الضمان والدقة
+                                في الإصلاح.
+                            </p>
+                            <a href="#" class="service-btn">
+                                <span>طلب الخدمة</span>
+                                <img
+                                    src="./assets/left.png"
+                                    alt="ايقونه طلب الخدمة"
+                                />
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- الكارد السادس: صيانة الميكرويف -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper">
+                            <img
+                                src="./assets/card5.jpg"
+                                alt="صيانة الميكرويف"
+                            />
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title">صيانة الميكرويف</h3>
+                            <p class="service-desc">
+                                نُصلح أعطال الميكروويف بجميع أنواعه في المنزل،
+                                مع ضمان شامل وسرعة في التنفيذ.
+                            </p>
+                            <a href="#" class="service-btn">
+                                <span>طلب الخدمة</span>
+                                <img
+                                    src="./assets/left.png"
+                                    alt="ايقونه طلب الخدمة"
+                                />
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- الكارد السابع: صيانة المجفف -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper">
+                            <img
+                                src="./assets/card7.jpg"
+                                alt="صيانة الدراير(المجفف)"
+                            />
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title">
+                                صيانة الدراير (المجفف)
+                            </h3>
+                            <p class="service-desc">
+                                نقدم صيانة احترافية لمجففات الملابس بجميع
+                                الماركات، مع مهندسين معتمدين وضمان على الخدمة
+                                وقطع الغيار الأصلية.
+                            </p>
+                            <a href="#" class="service-btn">
+                                <span>طلب الخدمة</span>
+                                <img
+                                    src="./assets/left.png"
+                                    alt="ايقونه طلب الخدمة"
+                                />
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- الكارد الثامن: صيانة التكيفات -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper">
+                            <img
+                                src="./assets/card8jpg.jpg"
+                                alt="صيانة التكيفات"
+                            />
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title">صيانة التكيفات</h3>
+                            <p class="service-desc">
+                                فحص وصيانة أجهزة التكييف بأحدث التقنيات، مع
+                                تعبئة فريون وضمان تشغيل مثالي صيفاً وشتاءً.
+                            </p>
+                            <a href="#" class="service-btn">
+                                <span>طلب الخدمة</span>
+                                <img
+                                    src="./assets/left.png"
+                                    alt="ايقونه طلب الخدمة"
+                                />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="textservice">
+                كل خدمة تشمل تشخيصاً دقيقاً للأعطال، استبدال القطع التالفة بقطع
+                أصلية، وضبط الجهاز ليعمل بكفاءة عالية مجدداً.
+            </p>
         </section>
+        <!-- END SERVICES SECTION -->
+        <!-- WHY CHOOSE US SECTION -->
+        <section class="why-us-section">
+            <div class="why-us-container">
+                <!-- الجانب الأيمن: النصوص والكروت -->
+                <div class="why-us-content">
+                    <div class="why-us-header">
+                        <div class="why-us-badge">
+                            <img
+                                src="./assets/development.png"
+                                alt="مميزاتنا"
+                            />
+                            <span>مميزاتنا</span>
+                        </div>
+                        <!-- <h2 class="why-us-title">لماذا تختارون رفيق للصيانة ؟  </h2> -->
+                    </div>
+
+                    <!-- شبكة الكروت -->
+                    <div class="why-us-grid">
+                        <!-- الصف الأول: 3 كروت -->
+                        <div class="why-card">
+                            <div class="why-card-icon">
+                                <img src="./assets/car.png" alt="" />
+                            </div>
+                            <h3>صيانة فورية في جميع المحافظات</h3>
+                            <p>
+                                فريقنا موزع في كافة أنحاء مصر لتقديم خدمة عاجلة
+                                تصل إليكم خلال ساعات قليلة من الاتصال.
+                            </p>
+                        </div>
+
+                        <div class="why-card">
+                            <div class="why-card-icon">
+                                <img src="./assets/electrician.png" alt="" />
+                            </div>
+                            <h3>مهندسين معتمدون وضمان قطع أصلية</h3>
+                            <p>
+                                نضمن لكم العمل مع أفضل الخبراء واستبدال القطع
+                                التالفة بقطع غيار أصلية مع شهادة ضمان.
+                            </p>
+                        </div>
+
+                        <div class="why-card">
+                            <div class="why-card-icon">
+                                <img src="./assets/24-hours.png" alt="" />
+                            </div>
+                            <h3>دعم فني على مدار الساعة</h3>
+                            <p>
+                                متواجدون للاستشارات الفنية وحجز مواعيد الصيانة
+                                على مدار 24 ساعة.
+                            </p>
+                        </div>
+
+                        <!-- الصف الثاني: كاردين عراض (نصف ونصف) -->
+                        <div class="why-card why-card-bottom">
+                            <div class="why-card-icon">
+                                <img
+                                    src="./assets/quality-service.png"
+                                    alt=""
+                                />
+                            </div>
+                            <h3>تغطية شاملة لجميع الماركات</h3>
+                            <p>
+                                نتمتع بخبرة واسعة في صيانة أجهزة جميع الماركات
+                                العالمية مثل سامسونج، إل جي، بيكو، وايت ويل،
+                                توشيبا، زانوسي، وغيرها.
+                            </p>
+                        </div>
+
+                        <div class="why-card why-card-bottom">
+                            <div class="why-card-icon">
+                                <img src="./assets/home-repair.png" alt="" />
+                            </div>
+                            <h3>الراحة في منزلكم</h3>
+                            <p>
+                                لا حاجة لنقل الأجهزة؛ نخدمكم في المنزل بكل
+                                احترافية وسرعة.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الجانب الأيسر: الصورة (موجودة بعد المحتوى في الـ HTML لتظهر على اليسار مع الـ RTL) -->
+                <div class="why-us-image-wrapper">
+                    <img src="./assets/why.webp" alt="صيانة رفيق" />
+                </div>
+            </div>
+        </section>
+        <p class="disclaimer">
+            نقدم خدمات صيانة مستقلة ولسنا الوكيل الرسمي لأي علامة تجارية
+        </p>
+        <footer class="site-footer">
+            <!-- الشريط العرضي العلوي -->
+
+            <!-- محتوى الفوتر الرئيسي -->
+            <div class="footer-container">
+                <!-- العمود الأول: الشعار والوصف -->
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">
+                        <!-- استبدل logo.png بمسار اللوجو الخاص بك -->
+                        <img src="assets/raf.jpg" alt="Logo" />
+                    </div>
+                    <p class="about-text">
+                        متخصصون في صيانة جميع الأجهزة المنزلية من الغسالات
+                        والثلاجات والتكيفات وشاشات التلفزيون والميكروفات مع أفضل
+                        فنيين الصيانة في مصر.
+                    </p>
+                </div>
+
+                <!-- العمود الثاني: روابط سريعة -->
+                <div class="footer-col footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#">الرئيسية</a></li>
+                        <li><a href="#">عن الشركة</a></li>
+                        <li><a href="#">خدماتنا</a></li>
+                        <li><a href="#">آراء العملاء</a></li>
+                        <li><a href="#">المدونة</a></li>
+                        <li><a href="#">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- العمود الثالث: تواصل معنا -->
+                <div class="footer-col footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <!-- خط ساخن 1 -->
+                        <li>
+                            <i class="fa-solid fa-headset"></i>
+                            <span
+                                >الخط الساخن:
+                                <a href="tel:19580">19580</a></span
+                            >
+                        </li>
+                        <!-- خط ساخن 2 -->
+                        <li>
+                            <i class="fa-solid fa-phone-flip"></i>
+                            <span
+                                >الخط الساخن:
+                                <a href="tel:15607">16507</a></span
+                            >
+                        </li>
+                        <!-- واتساب -->
+                        <li>
+                            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                            <span
+                                >واتساب:
+                                <a
+                                    href="https://wa.me/201289966660"
+                                    target="_blank"
+                                    >01289966660</a
+                                ></span
+                            >
+                        </li>
+                        <li>
+                            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                            <span
+                                >واتساب:
+                                <a
+                                    href="https://wa.me/201063646662"
+                                    target="_blank"
+                                    >01063646662</a
+                                ></span
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- الشريط السفلي للحقوق -->
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © RaFik-Service 2026</p>
+            </div>
+        </footer>
+
+        <!-- مكتبة الأيقونات (Font Awesome) ضع هذا السطر في <head> للموقع إذا لم تكن مضافة -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
     </body>
     <script src="script.js"></script>
 </html>
