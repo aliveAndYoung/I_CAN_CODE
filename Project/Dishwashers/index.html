@@ -1,0 +1,342 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+        />
+        <!-- روابط خط Cairo من جوجل -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- مكتبة Font Awesome للأيقونات -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+
+        <!-- ملف الـ CSS -->
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="../globals/style.css" />
+        <title>RaFik-Service</title>
+    </head>
+    <body>
+        <!-- NAVBAR -->
+        <nav class="nav">
+            <div class="logo-container">
+                <img src="../assets/raf.webp" width="60" alt="Logo" />
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="links-container" id="links-container">
+                <ul class="links">
+                    <li><a href="../">الرئيسية</a></li>
+                    <li><a href="../who_are_we/">من نحن</a></li>
+                    <li class="dropdown">
+                        <a class="active">خدماتنا</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="../parts">قطع الغيار</a></li>
+                            <li class="dropdown_2">
+                                <a class="active" >صيانه الاجهزه المنزليه</a>
+                                <ul class="dropdown-menu_2">
+                                    <li>
+                                        <a href="../Fridge_Repair/"
+                                            >صيانه تلاجات</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="../Washing_machine/"
+                                            >صيانه غسالات الملابس</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a class="active">صيانه غسالات اطباق</a>
+                                    </li>
+                                    <li>
+                                        <a href="../D_freezer/"
+                                            >صيانه ديب فريزر</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="../tv/"
+                                            >صيانه شاشات التلفزيون</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="../Microwave/"
+                                            >صيانه الميكرويف</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="../Clothes_Dryer/"
+                                            >صيانه الدراير</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="../Air_conditioner/"
+                                            >صيانه التكيفات</a
+                                        >
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="../reviews/">اراء العملاء</a></li>
+                    <li><a href="../blog/">المدونة</a></li>
+                    <li><a href="../contact_us/">تواصل بنا</a></li>
+                    <li><a href="../privacy/">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- END NAVBAR -->
+
+        <!-- CALL US FIXED BUTTON -->
+        <button class="call-us">
+            <a href="tel:19580">
+                <img src="../assets/phone.webp" alt="phone icon" />
+            </a>
+        </button>
+        <!-- END CALL US FIXED BUTTON -->
+
+        <!-- WHATSAPP FIXED BUTTON -->
+        <a
+            href="https://wa.me/201289966660"
+            class="fixed-contact-link whatsapp-link"
+            target="_blank"
+        >
+            <img src="../assets/16.webp" alt="WhatsApp" />
+        </a>
+        <!-- END WHATSAPP FIXED BUTTON -->
+        <section class="service-section">
+            <div class="container">
+                <!-- قسم النصوص والزر -->
+                <div class="content-box">
+                    <h2 class="title">صيانة غسالات الأطباق</h2>
+                    <p class="description">
+                        الحياة من غير غسالة أطباق شغالة كويس بتبقى صعبة، خصوصًا
+                        مع ضغط الشغل وروتين البيت. علشان كده، وجود خدمة متخصصة
+                        في صيانة غسالات أطباق بقى ضروري جدًا. إحنا مركزنا
+                        المعتمد بنقدملك كل اللي محتاجه من تصليح غسالات أطباق
+                        وإصلاح غسالات أطباق بخبرة سنين. اتصل بينا على
+                        <span class="phone-number">19580</span> وهتلاقي الحل
+                        السريع لأي مشكلة.
+                    </p>
+                    <a href="tel:19580" class="cta-button">
+                        <i class="fa-solid fa-phone-flip"></i>
+                        حجز موعد صيانة الآن
+                    </a>
+                </div>
+
+                <!-- قسم الصورة -->
+                <div class="image-box">
+                    <img src="../assets/w3.webp" alt="صيانة غسالات الأطباق" />
+                </div>
+            </div>
+        </section>
+        <div class="main-container">
+            <!-- قسم أهم الأعطال الشائعة -->
+            <section class="common-faults">
+                <h2 class="section-title">أهم الأعطال الشائعة</h2>
+
+                <div class="cards-grid">
+                    <!-- الكارت الأول -->
+                    <div class="card">
+                        <h3>مشاكل التشغيل</h3>
+                        <p>
+                            كتير من العملاء بيلاحظوا إن غسالة الأطباق مش بتشتغل
+                            خالص أو بتفصل فجأة، هنا لازم تدخل فوري من متخصص في
+                            صيانة غسالة أطباق...
+                        </p>
+                    </div>
+
+                    <!-- الكارت الثاني -->
+                    <div class="card">
+                        <h3>مشكلة التنظيف</h3>
+                        <p>
+                            لو الأطباق بتطلع مش نظيفة زي الأول، ده معناه إن فيه
+                            عطل محتاج تصليح غسالة أطباق أو إصلاح شامل للرشاشات
+                            أو الفلاتر.
+                        </p>
+                    </div>
+
+                    <!-- الكارت الثالث -->
+                    <div class="card">
+                        <h3>أعطال التصريف</h3>
+                        <p>
+                            أحيانًا غسالة الأطباق بتحتفظ بالميه ومبتصرفش وده
+                            يستدعي تصليح غسالة أطباق في أسرع وقت.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم الحلول المقدمة -->
+            <section class="solutions-section">
+                <div class="pill-header">الحلول المقدمة</div>
+
+                <p class="intro-text">
+                    إحنا في <strong>مركز صيانة غسالات أطباق</strong> بنعتمد على
+                    خبرة ومهارة فريقنا:
+                </p>
+
+                <ul class="features-list">
+                    <li>تصليح غسالات أطباق في المنزل بدون ما تتعب.</li>
+                    <li>تشخيص دقيق لكل غسالة أطباق لتحديد سبب العطل.</li>
+                    <li>إصلاح بجودة عالية وبقطع غيار أصلية.</li>
+                </ul>
+
+                <p class="call-text">
+                    متترددش، كلمنا دلوقتي على
+                    <span class="phone">19580</span> وخلي جهازك يرجع يشتغل زي
+                    الجديد.
+                </p>
+
+                <div class="btn-container">
+                    <a href="tel:19580" class="cta-btn">
+                        <i class="fa-solid fa-phone-flip"></i>
+                        حجز موعد صيانة الآن
+                    </a>
+                </div>
+            </section>
+        </div>
+        <div class="features-wrapper">
+            <!-- قسم مميزات مركز الصيانة -->
+            <section class="features-section">
+                <h2 class="section-title">مميزات مركز الصيانة</h2>
+
+                <div class="features-cards">
+                    <!-- الكارت الأول -->
+                    <div class="feature-card">
+                        <p>
+                            ثقة آلاف العملاء دليل نجاحنا في صيانة غسالة أطباق
+                            وتصليح غسالة أطباق.
+                        </p>
+                    </div>
+
+                    <!-- الكارت الثاني -->
+                    <div class="feature-card">
+                        <p>
+                            فريق معتمد يقدم لك إصلاح غسالات أطباق بكفاءة وسرعة.
+                        </p>
+                    </div>
+
+                    <!-- الكارت الثالث -->
+                    <div class="feature-card">
+                        <p>
+                            خدمة عملاء متاحة 24 ساعة لاستقبال استفسارك عن تصليح
+                            غسالات أطباق.
+                        </p>
+                    </div>
+
+                    <!-- الكارت الرابع -->
+                    <div class="feature-card">
+                        <p>
+                            خبرة طويلة في صيانة غسالات أطباق بأنواعها المختلفة.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم الضمان وقطع الغيار -->
+            <section class="guarantee-section">
+                <h2 class="guarantee-title">الضمان وقطع الغيار</h2>
+                <p class="guarantee-text">
+                    بعد أي إصلاح غسالة أطباق أو صيانة غسالة أطباق، هتاخد ضمان
+                    مكتوب يطمنك. كمان، كل قطع الغيار اللي بنستخدمها أصلية 100%،
+                    عشان تضمن إن غسالة الأطباق تشتغل بكفاءة بعد التصليح.
+                </p>
+            </section>
+        </div>
+        <footer class="site-footer">
+            <!-- الشريط العرضي العلوي -->
+
+            <!-- محتوى الفوتر الرئيسي -->
+            <div class="footer-container">
+                <!-- العمود الأول: الشعار والوصف -->
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">
+                        <!-- استبدل logo.png بمسار اللوجو الخاص بك -->
+                        <img src="../assets/raf.webp" alt="Logo" />
+                    </div>
+                    <p class="about-text">
+                        تنويه هام: نحن شركة مستقلة متخصصة في خدمات الصيانة
+                        المنزلية لمختلف العلامات التجارية، ونلتزم بتقديم أعلى
+                        مستويات الجودة من خلال استخدام قطع غيار أصلية وفنيين
+                        متخصصين مع توفير ضمان على جميع الخدمات المقدمة من
+                        خلالنا. ، ولا تربطنا بها أي علاقة رسمية أو شراكة تجارية.
+                        كما أن استخدام بعض المصطلحات مثل “التوكيل” أو “مركز
+                        الصيانة” يأتي لأغراض وصفية وتنظيمية فقط، بهدف تسهيل وصول
+                        العملاء إلى خدمات الصيانة والدعم الفني المناسبة عبر
+                        محركات البحث والمنصات الإلكترونية. ونعتز بثقة عملائنا
+                        ونسعى دائمًا لتقديم خدمات صيانة مستقلة تتميز بالمصداقية
+                        والكفاءة. مركز رفيق للصيانة وقطع الغيار مركز خدمة مستقل
+                        وغير خاضع للعلامات التجاريه .
+                    </p>
+                </div>
+
+                <!-- العمود الثاني: روابط سريعة -->
+                <div class="footer-col footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li>
+                            <a href="../who_are_we/index.html">عن الشركة</a>
+                        </li>
+                        <li><a href="../parts/index.html">خدماتنا</a></li>
+                        <li>
+                            <a href="../reviews/index.html">آراء العملاء</a>
+                        </li>
+                        <li><a href="../blog/index.html">المدونة</a></li>
+                        <li>
+                            <a href="../contact_us/index.html">تواصل معنا</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- العمود الثالث: تواصل معنا -->
+                <div class="footer-col footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <!-- خط ساخن 1 -->
+                        <li>
+                            <i class="fa-solid fa-headset"></i>
+                            <span
+                                >الخط الساخن:
+                                <a href="tel:19580">19580</a></span
+                            >
+                        </li>
+
+                        <!-- واتساب -->
+                        <li>
+                            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                            <span
+                                >واتساب:
+                                <a
+                                    href="https://wa.me/201289966660"
+                                    target="_blank"
+                                    >01289966660</a
+                                ></span
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- الشريط السفلي للحقوق -->
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © RaFik-Service 2026</p>
+            </div>
+        </footer>
+        <script src="../globals/script.js"></script>
+    </body>
+</html>

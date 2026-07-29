@@ -1,0 +1,337 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+        />
+        <!-- روابط خط Cairo من جوجل -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="../globals/style.css" />
+        <title>RaFik-Service</title>
+    </head>
+    <body>
+        <!-- NAVBAR -->
+        <nav class="nav">
+            <div class="logo-container">
+                <img src="../assets/raf.webp" width="60" alt="" />
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="links-container" id="links-container">
+                <ul class="links">
+                    <li><a href="../"> الرئيسية</a></li>
+                    <li><a href="./who_are_we/">من نحن </a></li>
+                    <li class="dropdown">
+                        <a class="active">خدماتنا</a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="../parts"> قطع الغيار</a>
+                            </li>
+                            <li class="dropdown_2">
+                                <a class="active" >صيانه الاجهزه المنزليه</a>
+                                <ul class="dropdown-menu_2">
+                                    <li>
+                                        <a href="../Fridge_Repair/"
+                                            >صيانه تلاجات
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="active"
+                                            >صيانه غسالات الملابس</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="../Dishwashers/"
+                                            >صيانه غسالات اطباق</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="../D_freezer/"
+                                            >صيانه ديب فريزر</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="../tv/"
+                                            >صيانه شاشات التلفزيون</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="../Microwave/"
+                                            >صيانه الميكرويف</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="../Clothes_Dryer/"
+                                            >صيانه الدراير</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="../Air_conditioner/"
+                                            >صيانه التكيفات</a
+                                        >
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="../reviews/">اراء العملاء</a></li>
+                    <li><a href="../blog/">المدونة</a></li>
+                    <li><a href="../contact_us/">تواصل بنا</a></li>
+                    <li><a href="../privacy/">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- END NAVBAR -->
+
+        <!-- CALL US FIXED BUTTON -->
+
+        <button class="call-us">
+            <a href="tel:19580">
+                <img src="../assets/phone.webp" alt="phone icon" />
+            </a>
+        </button>
+
+        <!-- END CALL US FIXED BUTTON -->
+        <!-- WHATSAPP FIXED BUTTON -->
+        <a
+            href="https://wa.me/201289966660"
+            class="fixed-contact-link whatsapp-link"
+            target="_blank"
+        >
+            <img src="../assets/16.webp" alt="WhatsApp" />
+        </a>
+        <!-- END WHATSAPP FIXED BUTTON -->
+        <!-- HERO WASHING MACHINE SECTION -->
+        <section class="hero-service-section">
+            <div class="hero-service-container">
+                <!-- Text Content (يمين في الشاشات الكبيرة) -->
+                <div class="hero-service-text-content">
+                    <h1 class="hero-service-title">صيانة غسالات الملابس</h1>
+
+                    <p class="hero-service-description">
+                        الغسالة بقت جزء أساسي من حياتنا اليومية، وأي عطل فيها
+                        بيأثر على راحتنا. علشان كده،
+                        <strong>صيانة غسالات</strong> بقت خدمة لا غنى عنها لكل
+                        بيت. من خلال فريقنا المتخصص، بنقدملك أفضل حلول في
+                        <strong>تصليح غسالات</strong> بجميع أنواعها. سواء محتاج
+                        <strong>مركز صيانة غسالات</strong> قريب منك أو عايز خبرة
+                        حقيقية في <strong>اصلاح غسالات</strong>، إحنا هنا علشان
+                        نساعدك. اتصل بينا دلوقتي على
+                        <a href="tel:19580" class="phone-link">19580</a> ،
+                        وهتلاقي خدمة سريعة ومضمونة.
+                    </p>
+
+                    <a href="tel:19580" class="booking-action-link">
+                        <i class="fa-solid fa-phone action-icon"></i>
+                        حجز موعد صيانة الان
+                    </a>
+                </div>
+
+                <!-- Image Box (شمال في الشاشات الكبيرة) -->
+                <div class="hero-service-image-box">
+                    <img
+                        src="../assets/w2.webp"
+                        alt="صيانة غسالات الملابس"
+                        class="hero-service-img"
+                    />
+                </div>
+            </div>
+        </section>
+        <!-- COMMON FAULTS SECTION -->
+        <section class="common-faults-section">
+            <h2 class="section-title">أهم الأعطال الشائعة</h2>
+            <div class="cards-container">
+                <!-- Card 1 -->
+                <div class="fault-card">
+                    <h3>أعطال كهربائية</h3>
+                    <p>
+                        كتير من العملاء بيواجهوا مشكلة إن الغسالة مش بتشتغل أو
+                        بتفصل فجأة، ده بيحتاج فحص دقيق في لوحة التحكم وعمل اصلاح
+                        متخصص.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="fault-card">
+                    <h3>أعطال الميه والتصريف</h3>
+                    <p>
+                        لو لقيت إن صيانة غسالة ضرورية بسبب تسريب ميه أو مشكلة في
+                        التصريف، يبقى لازم سرعة تصليح غسالة قبل ما يحصل تلف
+                        أكبر.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="fault-card">
+                    <h3>أعطال العصر والدوران</h3>
+                    <p>
+                        ممكن الغسالة ما تعصرش كويس، وساعتها بيكون محتاج اصلاح
+                        غسالات بأسرع وقت.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOLUTIONS SECTION -->
+        <section class="solutions-section">
+            <div class="solutions-container">
+                <!-- White Pill Title -->
+                <div class="pill-header">
+                    <h2>الحلول المقدمة</h2>
+                </div>
+
+                <div class="solutions-body">
+                    <h3>
+                        إحنا في <strong>مركز صيانة غسالات</strong> معتمدين على
+                        أحدث الأجهزة وأدق الفحوصات، فريقنا بيقدم:
+                    </h3>
+
+                    <ul class="solutions-list">
+                        <li>تصليح غسالات في المنزل.</li>
+                        <li>فحص شامل لكل غسالة وتحديد المشكلة بدقة.</li>
+                        <li>اصلاح الأعطال بشكل سريع وبأسعار مناسبة.</li>
+                    </ul>
+
+                    <p class="call-text">
+                        لو محتاج حل مضمون، كلمنا دلوقتي على
+                        <a href="tel:19580">19580</a> وخليك مطمن إن مشكلتك
+                        هتتحل.
+                    </p>
+
+                    <a href="tel:19580" class="booking-btn">
+                        <i class="fa-solid fa-phone"></i>
+                        حجز موعد صيانة الان
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- FEATURES SECTION -->
+        <section class="features-section">
+            <h2 class="section-title">مميزات مركز الصيانة</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    خبرة طويلة في صيانة غسالات بجميع الماركات.
+                </div>
+
+                <div class="feature-card">
+                    سرعة في الاستجابة وخدمة عملاء متاحة طول اليوم.
+                </div>
+
+                <div class="feature-card">
+                    وجود فريق متخصص في تصليح غسالات بأعلى جودة.
+                </div>
+
+                <div class="feature-card">
+                    ثقة عملائنا أكبر دليل على تميزنا في اصلاح غسالات.
+                </div>
+            </div>
+        </section>
+
+        <!-- WARRANTY SECTION -->
+        <section class="warranty-section">
+            <div class="warranty-container">
+                <h2 class="warranty-title">الضمان وقطع الغيار</h2>
+                <p class="warranty-text">
+                    بنضمنلك بعد أي <strong>تصليح غسالة</strong> أو
+                    <strong>صيانة غسالة</strong> إن الخدمة معاها ضمان مكتوب. غير
+                    كده، كل قطع الغيار أصلية 100% عشان نضمن كفاءة الغسالة بعد
+                    الاصلاح.
+                </p>
+            </div>
+        </section>
+        <footer class="site-footer">
+            <!-- الشريط العرضي العلوي -->
+
+            <!-- محتوى الفوتر الرئيسي -->
+            <div class="footer-container">
+                <!-- العمود الأول: الشعار والوصف -->
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">
+                        <!-- استبدل logo.png بمسار اللوجو الخاص بك -->
+                        <img src="../assets/raf.webp" alt="Logo" />
+                    </div>
+                    <p class="about-text">
+                        تنويه هام: نحن شركة مستقلة متخصصة في خدمات الصيانة
+                        المنزلية لمختلف العلامات التجارية، ونلتزم بتقديم أعلى
+                        مستويات الجودة من خلال استخدام قطع غيار أصلية وفنيين
+                        متخصصين مع توفير ضمان على جميع الخدمات المقدمة من
+                        خلالنا. ، ولا تربطنا بها أي علاقة رسمية أو شراكة تجارية.
+                        كما أن استخدام بعض المصطلحات مثل “التوكيل” أو “مركز
+                        الصيانة” يأتي لأغراض وصفية وتنظيمية فقط، بهدف تسهيل وصول
+                        العملاء إلى خدمات الصيانة والدعم الفني المناسبة عبر
+                        محركات البحث والمنصات الإلكترونية. ونعتز بثقة عملائنا
+                        ونسعى دائمًا لتقديم خدمات صيانة مستقلة تتميز بالمصداقية
+                        والكفاءة. مركز رفيق للصيانة وقطع الغيار مركز خدمة مستقل
+                        وغير خاضع للعلامات التجاريه .
+                    </p>
+                </div>
+
+                <!-- العمود الثاني: روابط سريعة -->
+                <div class="footer-col footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li>
+                            <a href="../who_are_we/index.html">عن الشركة</a>
+                        </li>
+                        <li><a href="../parts/index.html">خدماتنا</a></li>
+                        <li>
+                            <a href="../reviews/index.html">آراء العملاء</a>
+                        </li>
+                        <li><a href="../blog/index.html">المدونة</a></li>
+                        <li>
+                            <a href="../contact_us/index.html">تواصل معنا</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- العمود الثالث: تواصل معنا -->
+                <div class="footer-col footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <!-- خط ساخن 1 -->
+                        <li>
+                            <i class="fa-solid fa-headset"></i>
+                            <span
+                                >الخط الساخن:
+                                <a href="tel:19580">19580</a></span
+                            >
+                        </li>
+
+                        <!-- واتساب -->
+                        <li>
+                            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                            <span
+                                >واتساب:
+                                <a
+                                    href="https://wa.me/201289966660"
+                                    target="_blank"
+                                    >01289966660</a
+                                ></span
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- الشريط السفلي للحقوق -->
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © RaFik-Service 2026</p>
+            </div>
+        </footer>
+        <script src="../globals/script.js"></script>
+    </body>
+</html>
